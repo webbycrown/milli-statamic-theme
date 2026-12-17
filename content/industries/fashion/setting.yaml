@@ -1,6 +1,14 @@
+industry: fashion
 industry_label: 'Fashion magazine'
-site_name: 'Milli Fashion'
-theme_color: '#247A4D'
-theme_color_soft: '#EBF4F1'
-theme_color_dark: '#1B5E3B'
-seo_description: 'A fashion culture-magazine demo on the Milli theme.'
+settings:
+  site_name: 'Milli Fashion'
+  industry: fashion
+  industry_label: 'Fashion magazine'
+  logo: image/fashion-logo.svg
+  logo_white: image/fashion-logo-white.svg
+  seo_description: 'A fashion culture-magazine demo on the Milli theme.'
+  theme_color: '#247A4D'
+  theme_color_soft: '#EBF4F1'
+  theme_color_dark: '#1B5E3B'
+  hero_heading: 'Fashion culture, told in print'
+  # pages carry hero images; settings stay brand-only

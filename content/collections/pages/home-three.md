@@ -12,7 +12,7 @@ page_builder:
     text: "Explore a world where art, design, and culture converge. Milli brings you the stories, perspectives, and creative voices that define our time."
     button_label: Explore
     button_url: /about
-    hero_image: image/home-page-3.png
+    hero_image: image/catalogues/fashion/hero.jpg
     overlay_text: '"Unique magazine'
     circle_text: "Magazine cover Magazine cover "
   -
@@ -27,7 +27,7 @@ page_builder:
     type: magazine_feature
     heading: "The art of magazine storytelling"
     text: "Each issue of Milli is crafted to inspire, inform, and connect readers with the cultural stories that matter. From art and design to music and fashion."
-    image: image/megazin-img-1.png
+    image: image/catalogues/fashion/scene-1.webp
     button_label: Explore
     button_url: /editions
   -

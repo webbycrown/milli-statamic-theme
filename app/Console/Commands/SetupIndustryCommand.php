@@ -9,7 +9,7 @@ class SetupIndustryCommand extends Command
 {
     protected $signature = 'milli:setup {industry : original|fashion|menswear|womenswear|kids|streetwear|jewellery|beauty|accessories|homeware} {--force : Apply without asking}';
 
-    protected $description = 'Apply a Milli catalogue demo pack (brand colour, site name, home hero).';
+    protected $description = 'Apply a Milli catalogue demo pack (content files only; images are never overwritten).';
 
     public function handle(): int
     {
@@ -20,11 +20,14 @@ class SetupIndustryCommand extends Command
             return self::FAILURE;
         }
 
-        if (! $this->option('force') && ! $this->confirm(
-            "Apply the {$industry} Milli catalogue pack (site name, brand colour, home hero)?",
-            false
-        )) {
-            $this->warn('Cancelled. Settings were not changed.');
+        $this->line("The {$industry} demo pack makes these changes:");
+        foreach (MilliIndustry::summary($industry) as $line) {
+            $this->line('  - '.$line);
+        }
+        $this->line('Edits you made to those pages and Setting fields are lost. Run milli:setup fashion or milli:setup original to return to a shipped baseline.');
+
+        if (! $this->option('force') && ! $this->confirm('Continue?', false)) {
+            $this->warn('Cancelled. Nothing was changed.');
 
             return self::FAILURE;
         }
@@ -35,7 +38,7 @@ class SetupIndustryCommand extends Command
             return self::FAILURE;
         }
 
-        $this->info("Milli catalogue set to {$industry}. Brand colour and labels updated.");
+        $this->info("Milli catalogue set to {$industry}.");
 
         return self::SUCCESS;
     }

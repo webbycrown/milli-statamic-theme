@@ -1,35 +1,8 @@
 @font-face {
-	font-family: 'Arsenica Trial';
-	src: url('../fonts/ArsenicaTrial-Bold.eot');
-	src: url('../fonts/ArsenicaTrial-Bold.eot?#iefix') format('embedded-opentype'),
-		url('../fonts/ArsenicaTrial-Bold.woff2') format('woff2'),
-		url('../fonts/ArsenicaTrial-Bold.woff') format('woff'),
-		url('../fonts/ArsenicaTrial-Bold.ttf') format('truetype');
+	font-family: 'Cormorant Garamond';
+	src: url('../fonts/CormorantGaramond-Bold.woff2') format('woff2'),
+		url('../fonts/CormorantGaramond-Bold.woff') format('woff');
 	font-weight: 700;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Arsenica Trial';
-	src: url('../fonts/ArsenicaTrial-Demibold.eot');
-	src: url('../fonts/ArsenicaTrial-Demibold.eot?#iefix') format('embedded-opentype'),
-		url('../fonts/ArsenicaTrial-Demibold.woff2') format('woff2'),
-		url('../fonts/ArsenicaTrial-Demibold.woff') format('woff'),
-		url('../fonts/ArsenicaTrial-Demibold.ttf') format('truetype');
-	font-weight: 600;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Arsenica Trial';
-	src: url('../fonts/ArsenicaTrial-Medium.eot');
-	src: url('../fonts/ArsenicaTrial-Medium.eot?#iefix') format('embedded-opentype'),
-		url('../fonts/ArsenicaTrial-Medium.woff2') format('woff2'),
-		url('../fonts/ArsenicaTrial-Medium.woff') format('woff'),
-		url('../fonts/ArsenicaTrial-Medium.ttf') format('truetype');
-	font-weight: 500;
 	font-style: normal;
 	font-display: swap;
 }
@@ -59,7 +32,7 @@
 }
 
 body {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	color: #000000;
 	overflow-x: hidden;
@@ -75,7 +48,7 @@ h3,
 h4,
 h5,
 h6 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	color: #000000;
 }
@@ -107,7 +80,7 @@ img {
 }
 
 .btn {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 500;
 	font-size: 16px;
@@ -121,7 +94,7 @@ img {
 }
 
 .btn-2 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 500;
 	font-size: 16px;
@@ -270,7 +243,7 @@ button.btn-2.btn-primary:hover {
 }
 
 .title-rg {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 67px;
@@ -279,7 +252,7 @@ button.btn-2.btn-primary:hover {
 }
 
 .intro-title {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 700;
 	font-size: 80px;
@@ -2109,7 +2082,7 @@ image.images-box {
 }
 
 .hero-content-pase-2 h3 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 700;
 	font-size: 100px;
@@ -3085,7 +3058,7 @@ image.images-box {
 }
 
 .megazin-page .megazin-wrap h3 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 45px;
@@ -3197,7 +3170,7 @@ image.images-box {
 }
 
 .blog-section .blog-wrap h3 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 35px;
@@ -3380,7 +3353,7 @@ body.editions #header {
 }
 
 .workshop-main-page h1 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 80px;
@@ -3417,7 +3390,7 @@ body.editions #header {
 }
 
 .workshop-main-page .workshop-contain-wrapp .workshop-item h4 {
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 36px;
@@ -3480,7 +3453,7 @@ body.editions #header {
 
 .workshop-detail-page .workshop-detail-wrap .workshop-title h3 {
 	text-align: center;
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 40px;
@@ -3506,7 +3479,7 @@ body.editions #header {
 
 .workshop-detail-page .workshop-home-wrap .workshop-home-contant h5 {
 
-	font-family: 'Arsenica Trial';
+	font-family: 'Cormorant Garamond';
 	font-style: normal;
 	font-weight: 600;
 	font-size: 22px;
@@ -3874,7 +3847,7 @@ body.editions #header {
 
 .faq-section .accordion .accordion-item .accordion-tabs {
 	padding: 26px 0px;
-	font-family: 'Arsenica Trial', serif;
+	font-family: 'Cormorant Garamond', serif;
 	font-weight: 600;
 	font-size: 24px;
 	cursor: pointer;
@@ -4507,7 +4480,7 @@ body.editions #header {
 	justify-content: space-between;
 	gap: 24px;
 	padding: 22px 0;
-	font-family: 'Arsenica Trial', serif;
+	font-family: 'Cormorant Garamond', serif;
 	font-weight: 600;
 	font-size: 24px;
 	line-height: 34px;

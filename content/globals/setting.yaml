@@ -1,8 +1,8 @@
 title: Setting
 data:
-  site_name: Milli
-  logo: image/logo.svg
-  logo_white: image/white-logo.svg
+  site_name: 'Milli Fashion'
+  logo: image/fashion-logo.svg
+  logo_white: image/fashion-logo-white.svg
   phone: '+01 987 6548 321'
   email: millimagazine@gmail.com
   address: '34 Red Barn Drive, Bradford, RI, 2808 United States'

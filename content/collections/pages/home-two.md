@@ -21,7 +21,7 @@ page_builder:
     type: artist
     heading: "Cultural Magazine Stories"
     text: "Discover compelling narratives that explore the intersection of art, tradition, and contemporary life. Our features delve into the creative processes and cultural movements shaping the world."
-    image: image/artist-img-1.png
+    image: image/catalogues/fashion/hero.jpg
     button_label: Explore
     button_url: /news
     heading_two: "Cultural Magazine Articles"

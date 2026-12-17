@@ -1,6 +1,14 @@
-industry_label: 'Original Milli magazine'
-site_name: Milli
-theme_color: '#576F72'
-theme_color_soft: '#E8E4D9'
-theme_color_dark: '#1F1F1F'
-seo_description: 'The original Milli culture-magazine demo — classic sage accent, original photos, and default home copy.'
+industry: original
+industry_label: 'Original magazine'
+settings:
+  site_name: Milli
+  industry: original
+  industry_label: 'Original magazine'
+  logo: image/logo.svg
+  logo_white: image/white-logo.svg
+  seo_description: 'Milli is a culture magazine dedicated to exploring art, design, music, and the stories that shape contemporary living. Discover fresh perspectives on creativity and cultural expression.'
+  theme_color: '#576F72'
+  theme_color_soft: '#E8E4D9'
+  theme_color_dark: '#1F1F1F'
+  hero_heading: 'Explore the world of culture and art'
+  # pages carry hero images; settings stay brand-only

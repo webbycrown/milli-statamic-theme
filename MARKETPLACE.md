@@ -12,7 +12,7 @@ milli-culture-magazine
 
 ## Summary
 
-Culture and lifestyle magazine starter kit for Statamic 5 — news, editions, culture blogs, workshops, careers, FAQ, and AJAX forms, with an original demo plus nine niche catalogue colours. Statamic Pro is required to keep all three forms.
+Culture and lifestyle magazine starter kit for Statamic 5 and 6 — news, editions, culture blogs, workshops, careers, FAQ, and AJAX forms, with an original demo plus nine niche catalogue packs. Setup only replaces listed pages and Setting fields; it does not overwrite files under public/assets. Statamic Pro is required to keep all three forms.
 
 ## Categories
 

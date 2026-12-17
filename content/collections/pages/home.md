@@ -6,11 +6,11 @@ template: page
 page_builder:
   -
     type: home_hero
-    heading: "Explore the world of culture and art"
-    text: "Milli is a culture magazine dedicated to exploring art, design, music, and the stories that shape contemporary living. Discover fresh perspectives on creativity and cultural expression."
+    heading: 'Fashion culture, told in print'
+    text: 'Milli Fashion is a culture magazine for clothes, runway notes, and the people who wear them. Same Milli layout — this catalogue leans green.'
     button_label: Explore
     button_url: /about
-    hero_image: image/hero-img.jpg
+    hero_image: image/catalogues/fashion/hero.jpg
     overlay_text: '"Magazine cover'
     circle_text: "Magazine cover Magazine cover "
   -
@@ -21,19 +21,19 @@ page_builder:
     button_url: /culture
     images:
       -
-        image: image/stories-img-1.jpg
+        image: image/catalogues/fashion/scene-1.webp
         alt: Cultural story
       -
-        image: image/stories-img-2.jpg
+        image: image/catalogues/fashion/scene-2.webp
         alt: Cultural story
       -
-        image: image/stories-img-3.jpg
+        image: image/catalogues/fashion/story-1.webp
         alt: Cultural story
       -
-        image: image/stories-img-4.jpg
+        image: image/catalogues/fashion/story-2.webp
         alt: Cultural story
       -
-        image: image/stories-img-5.jpg
+        image: image/catalogues/fashion/story-3.webp
         alt: Cultural story
   -
     type: news_slider

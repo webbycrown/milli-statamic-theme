@@ -1,11 +1,11 @@
-{{# Workshop detail (workshop-detail.html) #}}
+{{# Workshop detail — full layout from workshop-detail.html #}}
 <section class="workshop-detail-page">
 	<div class="container">
 		<div class="row">
 			<div class="row-12">
 				<div class="workshop-detail-wrap">
 					<div class="workshop-title">
-						<h3 class="title-rg" data-aos="fade-up" data-aos-duration="1000">{{ title }}</h3>
+						<h3 class="title-rg" data-aos="fade-up" data-aos-duration="1000">{{ page_label or title }}</h3>
 					</div>
 					<div class="workshop-detail-home-page">
 						<div class="workshop-home-wrap">
@@ -14,11 +14,51 @@
 								<img src="{{ partial:partials/media-url :file="image" }}" alt="{{ title }}">
 							</div>
 							{{ /if }}
-							{{ if content }}
+
+							{{ if lead }}
 							<div class="workshop-home-contant" data-aos="fade-up" data-aos-duration="1000">
-								{{ content }}
+								<h5>{{ lead }}</h5>
 							</div>
 							{{ /if }}
+
+							{{ if heading_one }}
+							<h4 data-aos="fade-up" data-aos-duration="1000">{{ heading_one }}</h4>
+							{{ /if }}
+							{{ if text_one }}
+							<p data-aos="fade-up" data-aos-duration="1000">{{ text_one }}</p>
+							{{ /if }}
+
+							{{ if list_heading or list_items or list_aside }}
+							<div class="workshop-detail-wrappp">
+								{{ if list_heading or list_items }}
+								<div class="workshop-detail-list-group" data-aos="fade-up" data-aos-duration="1000">
+									{{ if list_heading }}
+									<h5>{{ list_heading }}</h5>
+									{{ /if }}
+									{{ if list_items }}
+									<ul>
+										{{ list_items }}
+										<li><p>{{ value ?? item ?? text }}</p></li>
+										{{ /list_items }}
+									</ul>
+									{{ /if }}
+								</div>
+								{{ /if }}
+								{{ if list_aside }}
+								<div class="workshop-detail-list-content">
+									<p data-aos="fade-up" data-aos-duration="1000">{{ list_aside }}</p>
+								</div>
+								{{ /if }}
+							</div>
+							{{ /if }}
+
+							{{ if heading_two }}
+							<h4 data-aos="fade-up" data-aos-duration="1000">{{ heading_two }}</h4>
+							{{ /if }}
+							{{ if text_two }}
+							<p data-aos="fade-up" data-aos-duration="1000">{{ text_two }}</p>
+							{{ /if }}
+
 							{{ if gallery }}
 							<div class="workshop-detail-grid-img">
 								<div class="workshop-img-grid-item">
@@ -30,6 +70,17 @@
 								</div>
 							</div>
 							{{ /if }}
+
+							{{ if content_closing }}
+							<div data-aos="fade-up" data-aos-duration="1000">
+								{{ content_closing | markdown }}
+							</div>
+							{{ elseif content }}
+							<div data-aos="fade-up" data-aos-duration="1000">
+								{{ content }}
+							</div>
+							{{ /if }}
+
 							<ul class="social-media">
 								{{ setting:social_links }}
 								<li data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">

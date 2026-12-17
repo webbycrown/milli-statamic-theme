@@ -8,7 +8,7 @@ page_builder:
     type: about_intro
     heading: About Milli
     text: "Milli is a culture and lifestyle magazine that celebrates creativity, design, and the diverse stories shaping contemporary life. Founded on the belief that culture connects us all, we curate content that inspires and informs."
-    image: image/about-intro.jpg
+    image: image/catalogues/fashion/hero.jpg
   -
     type: about_content
     heading: Our Story
@@ -18,7 +18,7 @@ page_builder:
       Our editorial team brings together writers, photographers, and designers who share a commitment to quality journalism and visual storytelling. Every issue is crafted to surprise, inspire, and spark meaningful conversations.
 
       We believe that culture is not something to be observed from a distance but experienced, discussed, and shared. That is why Milli exists — to bring readers closer to the stories and people behind the art, design, and ideas that move us forward.
-    image: image/about-content-img.jpg
+    image: image/catalogues/fashion/scene-1.webp
   -
     type: about_stories
     heading: Cultural Stories
@@ -28,13 +28,13 @@ page_builder:
       From intimate portraits of artists in their studios to sweeping explorations of architectural movements, our stories aim to illuminate the human experience through the lens of culture and creativity.
     images:
       -
-        image: image/stories-img-4.jpg
+        image: image/catalogues/fashion/scene-2.webp
         alt: Cultural story
       -
-        image: image/stories-img-1.jpg
+        image: image/catalogues/fashion/story-1.webp
         alt: Cultural story
       -
-        image: image/stories-img-2.jpg
+        image: image/catalogues/fashion/story-2.webp
         alt: Cultural story
   -
     type: about_description

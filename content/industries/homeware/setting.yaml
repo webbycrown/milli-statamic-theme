@@ -1,6 +1,14 @@
+industry: homeware
 industry_label: 'Homeware magazine'
-site_name: 'Milli Homeware'
-theme_color: '#0F766E'
-theme_color_soft: '#CCFBF1'
-theme_color_dark: '#115E59'
-seo_description: 'A homeware culture-magazine demo on the Milli theme.'
+settings:
+  site_name: 'Milli Homeware'
+  industry: homeware
+  industry_label: 'Homeware magazine'
+  logo: image/homeware-logo.svg
+  logo_white: image/homeware-logo-white.svg
+  seo_description: 'A homeware culture-magazine demo on the Milli theme.'
+  theme_color: '#0F766E'
+  theme_color_soft: '#CCFBF1'
+  theme_color_dark: '#115E59'
+  hero_heading: 'Homeware for the table and room'
+  # pages carry hero images; settings stay brand-only

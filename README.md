@@ -2,18 +2,27 @@
 
 A modern culture and lifestyle magazine theme for Statamic 5 and 6, featuring news articles, magazine editions, culture blogs, workshops, career listings, pricing plans, and FAQ — all managed from the Control Panel.
 
-Milli ships **nine catalogue packs** on one visual design: fashion, menswear, womenswear, kids, streetwear, jewellery, beauty, accessories, and homeware. Each pack sets the site name, brand colour, logo wordmark, and home hero copy.
+Milli ships **ten catalogue packs** on one visual design: original, fashion, menswear, womenswear, kids, streetwear, jewellery, beauty, accessories, and homeware. The kit installs with the **fashion** pack. Each pack has its own photographs under `public/assets/image/catalogues/{slug}` (original uses the classic shared theme photos).
 
 ## After install — choose a catalogue
 
 Starter-kit install is non-interactive. Run one command to apply a niche demo pack:
 
 ```bash
-php please milli:setup fashion --force
-# or: menswear | womenswear | kids | streetwear | jewellery | beauty | accessories | homeware
+php please milli:setup fashion
+# or: original | menswear | womenswear | kids | streetwear | jewellery | beauty | accessories | homeware
 ```
 
-Changing the Setting → Catalogue select alone does not swap colours — run `php please milli:setup {slug}` for that.
+The command only copies content files. Before it runs, it lists exactly what it replaces:
+
+- the pages home, home-two, home-three, and about
+- these Setting fields: site_name, industry, industry_label, logo, logo_white, seo_description, theme_color, theme_color_soft, theme_color_dark
+
+It does not write any file under `public/assets`, and it leaves culture, news, editions, workshops and other Setting fields alone. `php please milli:setup fashion` or `milli:setup original` returns a shipped baseline. Pass `--force` to skip the confirmation question.
+
+Changing the Setting → Catalogue select alone does not swap pages or colours — run `php please milli:setup {slug}` for that.
+
+Third-party scripts, fonts (Be Vietnam Pro and Cormorant Garamond under the OFL), and the source of every image are listed in THIRD_PARTY.md.
 
 ## Theme Sections (page_builder types)
 

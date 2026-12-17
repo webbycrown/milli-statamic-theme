@@ -1,6 +1,14 @@
+industry: accessories
 industry_label: 'Accessories magazine'
-site_name: 'Milli Accessories'
-theme_color: '#0369A1'
-theme_color_soft: '#E0F2FE'
-theme_color_dark: '#075985'
-seo_description: 'An accessories culture-magazine demo on the Milli theme.'
+settings:
+  site_name: 'Milli Accessories'
+  industry: accessories
+  industry_label: 'Accessories magazine'
+  logo: image/accessories-logo.svg
+  logo_white: image/accessories-logo-white.svg
+  seo_description: 'A accessories culture-magazine demo on the Milli theme.'
+  theme_color: '#0369A1'
+  theme_color_soft: '#E0F2FE'
+  theme_color_dark: '#075985'
+  hero_heading: 'Accessories that finish the page'
+  # pages carry hero images; settings stay brand-only

@@ -1,6 +1,14 @@
+industry: streetwear
 industry_label: 'Streetwear magazine'
-site_name: 'Milli Streetwear'
-theme_color: '#DC2626'
-theme_color_soft: '#FEE2E2'
-theme_color_dark: '#B91C1C'
-seo_description: 'A streetwear culture-magazine demo on the Milli theme.'
+settings:
+  site_name: 'Milli Streetwear'
+  industry: streetwear
+  industry_label: 'Streetwear magazine'
+  logo: image/streetwear-logo.svg
+  logo_white: image/streetwear-logo-white.svg
+  seo_description: 'A streetwear culture-magazine demo on the Milli theme.'
+  theme_color: '#DC2626'
+  theme_color_soft: '#FEE2E2'
+  theme_color_dark: '#B91C1C'
+  hero_heading: 'Streetwear drops and desk notes'
+  # pages carry hero images; settings stay brand-only

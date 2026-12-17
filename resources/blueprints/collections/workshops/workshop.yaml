@@ -12,6 +12,12 @@ tabs:
               required: true
               display: Title
           -
+            handle: page_label
+            field:
+              type: text
+              display: Page label
+              instructions: Optional H3 above the detail (HTML uses “our workshop”).
+          -
             handle: star_image
             field:
               type: assets
@@ -36,11 +42,46 @@ tabs:
               type: textarea
               display: Excerpt
           -
-            handle: content
+            handle: lead
             field:
-              type: markdown
-              display: Content
-              automatic_line_breaks: true
+              type: textarea
+              display: Lead
+              instructions: Large intro under the hero image (H5 in the HTML).
+          -
+            handle: heading_one
+            field:
+              type: text
+              display: First section heading
+          -
+            handle: text_one
+            field:
+              type: textarea
+              display: First section text
+          -
+            handle: list_heading
+            field:
+              type: text
+              display: List heading
+          -
+            handle: list_items
+            field:
+              type: list
+              display: List items
+          -
+            handle: list_aside
+            field:
+              type: textarea
+              display: List side text
+          -
+            handle: heading_two
+            field:
+              type: text
+              display: Second section heading
+          -
+            handle: text_two
+            field:
+              type: textarea
+              display: Second section text
           -
             handle: gallery
             field:
@@ -59,6 +100,19 @@ tabs:
                   field:
                     type: text
                     display: Alt text
+          -
+            handle: content_closing
+            field:
+              type: textarea
+              display: Closing paragraphs
+              instructions: Text after the gallery (use blank lines between paragraphs).
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Extra content
+              automatic_line_breaks: true
+              instructions: Fallback body if structured fields are empty.
   seo:
     display: SEO
     sections:
